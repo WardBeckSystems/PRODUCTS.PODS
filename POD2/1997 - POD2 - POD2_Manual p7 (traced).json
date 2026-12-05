@@ -1,0 +1,66 @@
+{
+ "drawing": "Products/PODS/POD2/1997 - POD2 - POD2_Manual.pdf",
+ "page": 7,
+ "version": 1,
+ "trace": "_traces/d9ca965d01bbf8b1-p7.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1546, 2000],
+  "mm": [333.8, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "7", "pages": "8"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [112.7, 170.8, 225.2, 388.6],
+ "outlines": {
+  "line": {"rings": 38, "straight": {"n": 450, "mm": 660.1}, "curved": {"n": 83, "mm": 139.7}},
+  "text": {"rings": 225, "straight": {"n": 2458, "mm": 3150.0}, "curved": {"n": 633, "mm": 951.6}}
+ },
+ "circles": [
+  {"c": [156.7, 376.5], "r": 2.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [208.6, 376.4], "r": 2.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [180.5, 376.5], "r": 2.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]},
+  {"c": [132.5, 376.5], "r": 2.9, "kind": "circle", "span": 360, "from": ["outline (one edge)"]}
+ ],
+ "boxes": [],
+ "text": {
+  "words": 21,
+  "lines": [
+   {"mm": [125.4, 380.2, 212.9, 390.3], "text": "GPL Control Connections"},
+   {"mm": [139.0, 352.8, 200.6, 363.3], "text": "1. Mix (Pod2 only)"},
+   {"mm": [138.2, 344.8, 161.3, 353.4], "text": "2. NIC"},
+   {"mm": [138.0, 334.2, 169.7, 344.8], "text": "3. Input 1"},
+   {"mm": [144.9, 325.1, 170.1, 335.7], "text": "Input 2"},
+   {"mm": [138.0, 316.3, 170.3, 326.6], "text": "5. Input 3"},
+   {"mm": [138.4, 307.0, 170.1, 317.3], "text": "6. Input 4"},
+   {"mm": [145.1, 298.4, 170.1, 308.7], "text": "Input 5"},
+   {"mm": [138.4, 289.3, 170.1, 299.6], "text": "8. Input 6"},
+   {"mm": [146.2, 282.4, 164.9, 289.8], "text": "GND"},
+   {"mm": [126.1, 264.3, 212.9, 274.6], "text": "GPL Control Connections"},
+   {"mm": [150.1, 255.8, 188.3, 264.5], "text": "for PQD3O"},
+   {"mm": [160.0, 237.9, 180.7, 249.0], "text": "Input"},
+   {"mm": [153.1, 229.3, 184.8, 239.6], "text": "2. Input 2"},
+   {"mm": [153.1, 220.6, 184.8, 230.5], "text": "3. Input 3"},
+   {"mm": [160.8, 212.0, 184.8, 221.8], "text": "Input 4"},
+   {"mm": [153.7, 204.7, 179.6, 212.8], "text": "5. GND"},
+   {"mm": [153.7, 196.0, 176.4, 204.2], "text": "6. NIC"},
+   {"mm": [154.8, 186.8, 176.8, 194.9], "text": "7. NIC"},
+   {"mm": [154.8, 177.5, 176.8, 185.6], "text": "8. NIC"},
+   {"mm": [154.4, 168.8, 177.5, 177.0], "text": "9. NIC"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1546 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 113–225 mm across, 171–389 mm up",
+  "- **Outlines:** line 38 rings, 450 straight (660 mm) / 83 curved (140 mm); text 225 rings, 2,458 straight (3,150 mm) / 633 curved (952 mm)",
+  "- **Circles and arcs:** 4 circles, 0 arcs; largest r 2.9 @ (156.7, 376.5), r 2.9 @ (208.6, 376.4), r 2.9 @ (180.5, 376.5), r 2.9 @ (132.5, 376.5)",
+  "- **Words (OCR):** 21 in 21 lines: GPL Control Connections · 1. Mix (Pod2 only) · 2. NIC · 3. Input 1 · Input 2 · 5. Input 3 · 6. Input 4 · Input 5 · 8. Input 6 · GND · GPL Control Connections · for PQD3O"
+ ]
+}
