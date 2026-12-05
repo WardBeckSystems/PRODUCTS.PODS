@@ -47,6 +47,12 @@ The Ward-Beck Systems POD series: small single-function audio interfaces and amp
 | [POD8A](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD8A.html) | Analog Audio Distribution Amplifier |
 | [POD9](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD9.html) | Video Switcher |
 
+<!-- mechanical: tools/mech_parts.py -->
+## Mechanical parts
+
+102 custom Metal Shop parts (panels, covers, brackets, lenses, standoffs): [MECHANICAL/README.md](MECHANICAL/README.md).
+<!-- /mechanical -->
+
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
 

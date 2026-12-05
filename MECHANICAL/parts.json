@@ -1,0 +1,821 @@
+{
+ "source": "WBS-CUSTOM / Metal Shop catalogue",
+ "parts": [
+  {
+   "part": "POD-001",
+   "name": "POD Universal Top Cover",
+   "catalogue": "POD UNIVERSAL TOP COVER",
+   "rohs": true,
+   "shop": "Metal Shop / POD",
+   "product": "POD series (shared)"
+  },
+  {
+   "part": "POD-002",
+   "name": "POD Universal Bottom Cover",
+   "catalogue": "POD UNIVERSAL BOTTOM COVER",
+   "rohs": true,
+   "shop": "Metal Shop / POD",
+   "product": "POD series (shared)"
+  },
+  {
+   "part": "POD-004",
+   "name": "POD Inner Bracket",
+   "catalogue": "POD INNER BRACKET",
+   "rohs": true,
+   "shop": "Metal Shop / POD",
+   "product": "POD series (shared)"
+  },
+  {
+   "part": "POD-005",
+   "name": "RMK2 Center Mounting Bracket",
+   "catalogue": "RMK2 CENTER MOUNTING BRACKET",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD series (shared)"
+  },
+  {
+   "part": "POD-006",
+   "name": "RMK2 Top Cover",
+   "catalogue": "RMK2 TOP COVER",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD series (shared)"
+  },
+  {
+   "part": "POD-007",
+   "name": "RMK2 Bottom Pan",
+   "catalogue": "RMK2 BOTTOM PAN",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD series (shared)"
+  },
+  {
+   "part": "POD-008",
+   "name": "RMK2 Mounting Wing",
+   "catalogue": "RMK2 MOUNTING WING",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD series (shared)"
+  },
+  {
+   "part": "POD-009-1",
+   "name": "RMK1 Mounting Wing LHS",
+   "catalogue": "RMK1 MOUNTING WING LHS",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD series (shared)"
+  },
+  {
+   "part": "POD-009-2",
+   "name": "RMK1 Mounting Wing RHS",
+   "catalogue": "RMK1 MOUNTING WING RHS",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD series (shared)"
+  },
+  {
+   "part": "POD-010",
+   "name": "POD Blank Front/Rear Panel",
+   "catalogue": "POD BLANK FRONT/REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / POD / FRONT / REAR",
+   "product": "POD series (shared)"
+  },
+  {
+   "part": "POD-011",
+   "name": "Power Supply Mounting Bracket",
+   "catalogue": "POWER SUPPLY MOUNTING BRACKET",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD series (shared)"
+  },
+  {
+   "part": "POD-015",
+   "name": "Styrene Mounting Spacer",
+   "catalogue": "STYRENE MOUNTING SPACER",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD series (shared)"
+  },
+  {
+   "part": "POD-016",
+   "name": "Dual POD Mounting Wing",
+   "catalogue": "DUAL POD MOUNTING WING",
+   "rohs": true,
+   "shop": "Metal Shop / POD",
+   "product": "POD series (shared)"
+  },
+  {
+   "part": "POD-017",
+   "name": "Dual POD Joiner Plate",
+   "catalogue": "DUAL POD JOINER PLATE",
+   "rohs": true,
+   "shop": "Metal Shop / POD",
+   "product": "POD series (shared)"
+  },
+  {
+   "part": "POD1-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD1"
+  },
+  {
+   "part": "POD1-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD1"
+  },
+  {
+   "part": "POD10-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD10"
+  },
+  {
+   "part": "POD10/110-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD10"
+  },
+  {
+   "part": "POD10A-FRONT",
+   "name": "Front Panel - AES Switch",
+   "catalogue": "FRONT PANEL - AES SWITCH",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD10A"
+  },
+  {
+   "part": "POD10A-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD10A"
+  },
+  {
+   "part": "POD11A-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD11A"
+  },
+  {
+   "part": "POD11A-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD11A"
+  },
+  {
+   "part": "POD12-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD12"
+  },
+  {
+   "part": "POD12/110-REAR",
+   "name": "POD12/110 Rear Panel",
+   "catalogue": "POD12/110 REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / POD / REAR",
+   "product": "POD12"
+  },
+  {
+   "part": "POD12/75-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD12"
+  },
+  {
+   "part": "POD12A-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD12A"
+  },
+  {
+   "part": "POD12A-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD12A"
+  },
+  {
+   "part": "POD13A-M1",
+   "name": "POD13A Front Panel",
+   "catalogue": "POD13A FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / POD / FRONT",
+   "product": "POD13A"
+  },
+  {
+   "part": "POD13A-M2",
+   "name": "POD13A Rear Panel",
+   "catalogue": "POD13A REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / POD / REAR",
+   "product": "POD13A"
+  },
+  {
+   "part": "POD14A-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD14A"
+  },
+  {
+   "part": "POD14A-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD14A"
+  },
+  {
+   "part": "POD14B-BRACKET",
+   "name": "Mounting Bracket",
+   "catalogue": "Mounting Bracket",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD14B"
+  },
+  {
+   "part": "POD14B-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD14B"
+  },
+  {
+   "part": "POD14B-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD14B"
+  },
+  {
+   "part": "POD15A-FRONT",
+   "name": "POD15A Front Panel",
+   "catalogue": "POD15A FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / POD / FRONT",
+   "product": "POD15A"
+  },
+  {
+   "part": "POD15A-REAR",
+   "name": "POD15A Rear Panel",
+   "catalogue": "POD15A REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / POD / REAR",
+   "product": "POD15A"
+  },
+  {
+   "part": "POD16-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD16"
+  },
+  {
+   "part": "POD16-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD16"
+  },
+  {
+   "part": "POD17-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD17"
+  },
+  {
+   "part": "POD17/110-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD17"
+  },
+  {
+   "part": "POD17/75-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD17"
+  },
+  {
+   "part": "POD18-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD18"
+  },
+  {
+   "part": "POD18-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD18"
+  },
+  {
+   "part": "POD2-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD2"
+  },
+  {
+   "part": "POD2-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD2"
+  },
+  {
+   "part": "POD22-M1",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD22"
+  },
+  {
+   "part": "POD22-M2",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD22"
+  },
+  {
+   "part": "POD24-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD24"
+  },
+  {
+   "part": "POD24-HEATSINK",
+   "name": "Heatsink",
+   "catalogue": "HEATSINK",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD24"
+  },
+  {
+   "part": "POD24-PLATE",
+   "name": "Mounting Plate",
+   "catalogue": "MOUNTING PLATE",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD24"
+  },
+  {
+   "part": "POD24-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD24"
+  },
+  {
+   "part": "POD25-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD25"
+  },
+  {
+   "part": "POD25-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD25"
+  },
+  {
+   "part": "POD26-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD26"
+  },
+  {
+   "part": "POD26-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD26"
+  },
+  {
+   "part": "POD28-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD28"
+  },
+  {
+   "part": "POD28-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD28"
+  },
+  {
+   "part": "POD29-M1",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD29"
+  },
+  {
+   "part": "POD29-M2",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD29"
+  },
+  {
+   "part": "POD29E-PLATE",
+   "name": "POD29E- PSU mounting Plate",
+   "catalogue": "POD29E- PSU mounting PLATE",
+   "rohs": false,
+   "shop": "Metal Shop / POD",
+   "product": "POD29"
+  },
+  {
+   "part": "POD29E-Rear",
+   "name": "POD-29E-Rear Panel - XLR power output +/- 12V",
+   "catalogue": "POD-29E-Rear panel - XLR power output +/- 12V",
+   "rohs": false,
+   "shop": "Metal Shop / POD / REAR",
+   "product": "POD29"
+  },
+  {
+   "part": "POD29L-PLATE",
+   "name": "POD29L-PSU mounting plate",
+   "catalogue": "POD29L-PSU mounting plate",
+   "rohs": false,
+   "shop": "Metal Shop / POD",
+   "product": "POD29"
+  },
+  {
+   "part": "POD29L-Rear",
+   "name": "POD-29E-Rear Panel - XLR power output +/- 24V with Phantom Power",
+   "catalogue": "POD-29E-Rear panel - XLR power output +/- 24V with Phantom Power",
+   "rohs": false,
+   "shop": "Metal Shop / POD / REAR",
+   "product": "POD29"
+  },
+  {
+   "part": "POD29X-Rear",
+   "name": "POD-29X-Rear Panel - XLR power output",
+   "catalogue": "POD-29X-Rear panel - XLR power output",
+   "rohs": false,
+   "shop": "Metal Shop / POD / REAR",
+   "product": "POD29"
+  },
+  {
+   "part": "POD2R-PLATE",
+   "name": "POD2 Remote Blank Plate",
+   "catalogue": "POD2 REMOTE BLANK PLATE",
+   "rohs": true,
+   "shop": "Metal Shop / POD",
+   "product": "POD2"
+  },
+  {
+   "part": "POD30-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD30"
+  },
+  {
+   "part": "POD30-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD30"
+  },
+  {
+   "part": "POD30-SPACER",
+   "name": "Spacer/SA-POD30-PBB",
+   "catalogue": "SPACER/SA-POD30-PBB",
+   "rohs": true,
+   "shop": "Metal Shop / POD",
+   "product": "POD30"
+  },
+  {
+   "part": "POD30R-PLATE-1",
+   "name": "POD30 Remote Blank Plate",
+   "catalogue": "POD30 Remote Blank Plate",
+   "rohs": true,
+   "shop": "Metal Shop / POD",
+   "product": "POD30"
+  },
+  {
+   "part": "POD30R-PLATE-2",
+   "name": "POD30R Remote Alignment Plate",
+   "catalogue": "POD30R Remote Alignment Plate",
+   "rohs": true,
+   "shop": "Metal Shop / POD",
+   "product": "POD30"
+  },
+  {
+   "part": "POD30R-PLATE-3",
+   "name": "POD30R Remote Securing Slug",
+   "catalogue": "POD30R Remote Securing Slug",
+   "rohs": true,
+   "shop": "Metal Shop / POD",
+   "product": "POD30"
+  },
+  {
+   "part": "POD31-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD31"
+  },
+  {
+   "part": "POD31-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD31"
+  },
+  {
+   "part": "POD33-M1",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD33"
+  },
+  {
+   "part": "POD33-M2",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD33"
+  },
+  {
+   "part": "POD33-M3",
+   "name": "Chroma Filter",
+   "catalogue": "CHROMA FILTER",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD33"
+  },
+  {
+   "part": "POD33-M4",
+   "name": "POD33 Standoff For Front Panel",
+   "catalogue": "POD33 STANDOFF FOR FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / POD / FRONT",
+   "product": "POD33"
+  },
+  {
+   "part": "POD33-M5",
+   "name": "POD33 Encoder Modification",
+   "catalogue": "POD33 ENCODER MODIFICATION",
+   "rohs": true,
+   "shop": "Metal Shop / POD",
+   "product": "POD33"
+  },
+  {
+   "part": "POD34-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD34"
+  },
+  {
+   "part": "POD34-PLATE",
+   "name": "Mounting Plate",
+   "catalogue": "MOUNTING PLATE",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD34"
+  },
+  {
+   "part": "POD34-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD34"
+  },
+  {
+   "part": "POD34-SPACER",
+   "name": "POD34 Spacer (Use in RMK2 and RMK3 for headphone jack)",
+   "catalogue": "POD34 Spacer (Use in RMK2 and RMK3 for headphone jack)",
+   "rohs": false,
+   "shop": "Metal Shop / POD",
+   "product": "POD34"
+  },
+  {
+   "part": "POD3A-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD3A"
+  },
+  {
+   "part": "POD3A-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD3A"
+  },
+  {
+   "part": "POD4-FRONT",
+   "name": "POD4 Front Panel",
+   "catalogue": "POD4 FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / POD / FRONT",
+   "product": "POD4"
+  },
+  {
+   "part": "POD4-REAR",
+   "name": "POD4 Rear Panel",
+   "catalogue": "POD4 REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / POD / REAR",
+   "product": "POD4"
+  },
+  {
+   "part": "POD4-SHIELD",
+   "name": "POD4 Shield",
+   "catalogue": "POD4 SHIELD",
+   "rohs": true,
+   "shop": "Metal Shop / POD",
+   "product": "POD4"
+  },
+  {
+   "part": "POD5-FRONT",
+   "name": "POD5 Front Panel",
+   "catalogue": "POD5 FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / POD / FRONT",
+   "product": "POD5"
+  },
+  {
+   "part": "POD5-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD5"
+  },
+  {
+   "part": "POD6-001",
+   "name": "Table Mounting Bracket",
+   "catalogue": "TABLE MOUNTING BRACKET",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD6"
+  },
+  {
+   "part": "POD6-002",
+   "name": "POD6C Rear Panel",
+   "catalogue": "POD6C REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / POD / REAR",
+   "product": "POD6"
+  },
+  {
+   "part": "POD6-MTG",
+   "name": "Table Mounting Bracket Kit",
+   "catalogue": "TABLE MOUNTING BRACKET KIT",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "POD6"
+  },
+  {
+   "part": "POD7-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD7"
+  },
+  {
+   "part": "POD7-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD7"
+  },
+  {
+   "part": "POD8-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD8"
+  },
+  {
+   "part": "POD8-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD8"
+  },
+  {
+   "part": "POD8A-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD8A"
+  },
+  {
+   "part": "POD8A-REAR-PHX",
+   "name": "Rear Panel Terminal Block",
+   "catalogue": "REAR PANEL PHOENIX",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD8A"
+  },
+  {
+   "part": "POD8A-REAR-QTP",
+   "name": "Rear Panel QTP",
+   "catalogue": "REAR PANEL QTP",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD8A"
+  },
+  {
+   "part": "POD8A-REAR-XLR",
+   "name": "Rear Panel XLR",
+   "catalogue": "REAR PANEL XLR",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD8A"
+  },
+  {
+   "part": "POD9-FRONT",
+   "name": "Front Panel",
+   "catalogue": "FRONT PANEL (SEE NOTES)",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "POD9"
+  },
+  {
+   "part": "POD9-REAR",
+   "name": "Rear Panel",
+   "catalogue": "REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "POD9"
+  }
+ ]
+}
