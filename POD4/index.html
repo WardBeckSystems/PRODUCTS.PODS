@@ -6,8 +6,11 @@ body { margin:0; padding:28px 16px 60px; color:var(--ink); font:15px/1.55 "Couri
 .sheet { position:relative; max-width:8.5in; margin:0 auto; background:var(--paper);
   padding:clamp(24px,6vw,64px) clamp(18px,7vw,72px) 56px clamp(30px,9vw,92px);
   box-shadow:0 1px 0 #d8d4c6, 0 18px 40px rgba(0,0,0,.5) }
-.sheet::before { content:""; position:absolute; left:clamp(10px,2.6vw,28px); top:10%; bottom:10%; width:16px;
-  background:radial-gradient(circle, var(--desk) 7px, rgba(0,0,0,.18) 8px, transparent 9px) 0 0/16px 33.3% repeat-y }
+.sheet { min-height:11in }
+/* letter 3-hole punch: holes 4.25in apart (1.25, 5.5, 9.75in down), again on every 11in page of a long sheet */
+.sheet::before { content:""; position:absolute; left:clamp(10px,2.6vw,28px); top:0; bottom:0; width:16px;
+  background:radial-gradient(circle at 8px 1.25in, var(--desk) 7px, rgba(0,0,0,.18) 8px, transparent 9px), radial-gradient(circle at 8px 5.5in, var(--desk) 7px, rgba(0,0,0,.18) 8px, transparent 9px), radial-gradient(circle at 8px 9.75in, var(--desk) 7px, rgba(0,0,0,.18) 8px, transparent 9px);
+  background-size:16px 11in; background-repeat:repeat-y }
 .top { display:flex; flex-wrap:wrap; gap:4px 16px; margin-bottom:18px; color:var(--faint) }
 a { color:var(--link); text-underline-offset:3px; text-decoration-thickness:1px } a:hover { background:var(--hl) }
 h1 { font-size:20px; margin:0 0 14px; text-transform:uppercase; letter-spacing:.04em; text-decoration:underline; text-underline-offset:5px }
@@ -28,10 +31,9 @@ blockquote { margin:6px 0; padding-left:12px; border-left:2px solid var(--rule);
 .sheet details.json pre { max-height:420px; overflow:auto; font-size:12px; background:#f1ede0; padding:8px; white-space:pre }
 .sheet details.json pre { max-height:420px; overflow:auto; font-size:12px; background:#f1ede0; padding:8px; white-space:pre }
 .wbs-conn { display:flex; gap:16px; align-items:flex-start } .wbs-conn .wbs-panel { flex:none; width:96px; height:auto; margin-top:6px }
-.wbs-face { flex:none; display:flex; flex-direction:column; gap:8px; align-items:center } .wbs-face .wbs-live:not(:empty) + svg.wbs-panel { display:none }
+.wbs-face { flex:none; display:flex; flex-direction:column; gap:8px; align-items:center } .wbs-face .wbs-live:not(:empty) + .wbs-panel { display:none }
 .wbs-face .flip { font-size:12px; cursor:pointer; color:var(--link); text-decoration:underline; background:none; border:0; font-family:inherit }
-.wbs-conn .wbs-main { flex:1; min-width:0 } .wbs-panel.solo { width:110px; height:auto; display:block; margin:6px 0 12px }
-img.wbs-panel { background:#fff; border:1px solid var(--rule) } .wbs-panel-a:hover { background:none }
+.wbs-conn .wbs-main { flex:1; min-width:0 } svg.wbs-panel.solo { width:110px; height:auto; display:block; margin:6px 0 12px }
 @media (max-width:600px) { .wbs-conn .wbs-panel { width:58px } .wbs-conn { gap:8px } }
 .foot { margin-top:36px; text-align:center; color:var(--faint) }
 .sheet details { border-left:3px solid var(--rule); padding:2px 0 2px 12px; margin:8px 0 2px } .sheet details summary { cursor:pointer; font-weight:700 }
@@ -40,7 +42,7 @@ img.wbs-panel { background:#fff; border:1px solid var(--rule) } .wbs-panel-a:hov
   vertical-align:top; box-shadow:0 2px 6px rgba(0,0,0,.12) }
 @media (max-width:600px) { .sheet::before { display:none } table { font-size:12.5px } }
 </style><link rel="stylesheet" href="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_skin.css?v=a167fc3f" data-wbs-skin></head><body><article class="sheet"><div class="top"><a href="https://wardbecksystems.github.io/WBSps.ca/index.html">Index</a><a href="https://wardbecksystems.github.io/WBSps.ca/Home.html">Wiki home</a><a href="https://wardbecksystems.github.io/WBSps.ca/PAGES/Timeline.html">Timeline</a><a href="https://wardbecksystems.github.io/WBSps.ca/search.html">Search</a><a href="https://wardbecksystems.github.io/WBSps.ca/status.html">Status</a></div><h1>POD4 — Dual Microphone Preamplifier</h1>
-<p><strong>▶ <a href="https://wardbecksystems.github.io/WBSps.ca/siumulation.html?plugin=pod4">Open the POD4 simulation</a></strong> — front panel, operator tutorial, one second in slow motion, block diagram, schematics and how each control drives the firmware</p>
+<p><strong>▶ <a href="../SIMULATION/?plugin=pod4">Open the POD4 simulation</a></strong> — front panel, operator tutorial, one second in slow motion, block diagram, schematics and how each control drives the firmware</p>
 <table>
 <thead>
 <tr>
@@ -59,7 +61,7 @@ img.wbs-panel { background:#fff; border:1px solid var(--rule) } .wbs-panel-a:hov
 </tr>
 <tr>
 <td>Try it</td>
-<td><a href="https://wardbecksystems.github.io/WBSps.ca/siumulation.html?plugin=pod4">full simulation: POD4</a> · <a href="https://wardbecksystems.github.io/WBSps.ca/kicad.html?m=POD4">KiCad symbol generator</a> · <a href="../../../_packages/POD4.zip">download package (zip)</a></td>
+<td><a href="../SIMULATION/?plugin=pod4">full simulation: POD4</a> · <a href="https://wardbecksystems.github.io/WBSps.ca/kicad.html?m=POD4">KiCad symbol generator</a> · <a href="https://github.com/WardBeckSystems/PRODUCTS.PODS/archive/refs/heads/main.zip">download package (zip)</a></td>
 </tr>
 <tr>
 <td>Earliest dated evidence</td>
@@ -79,14 +81,14 @@ img.wbs-panel { background:#fff; border:1px solid var(--rule) } .wbs-panel-a:hov
 </tr>
 <tr>
 <td>Folder</td>
-<td><a href="index.html">Products/PODS/POD4</a></td>
+<td><a href="https://github.com/WardBeckSystems/PRODUCTS.PODS/tree/main/POD4/SCHEMATICS/ORCAD/POD4">Products/PODS/POD4</a></td>
 </tr>
 </tbody>
 </table>
 <h2>Connections</h2>
 <p><em>What it is made of and what it is part of.</em></p>
 <div class="wbs-conn"><div class="wbs-face"><div class="wbs-live" data-m="POD4" data-n="Dual Microphone Preamplifier" data-cat="PODS"></div><svg class="wbs-panel" data-m="POD4" data-n="Dual Microphone Preamplifier" data-cat="PODS" role="img" aria-label="POD4 front panel (drawn from the simulator's layout)"></svg></div><div class="wbs-main"><div class="wbs-spice"></div><script type="application/json" class="wbs-spice-data">{"code":"POD4","title":"Dual Microphone Preamplifier","rto":null,"parts":[{"item":"SA14-306","title":"Dual Mic Preamplifier Component Layout","label":"SA14-306 Dual Mic Preamplifier Comp","href":"Register-Circuit-boards-SA14-nnn.html#sa14-306","note":"Circuit boards (SA14-nnn)"}],"parents":[]}</script></div></div>
-<script src="index.html"></script><h2>Pictures</h2><div class="thumbs"><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD4/1995%20-%20POD4%20-%20Front.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/WardBeckSystems/PRODUCTS.PODS/main/POD4/1995%20-%20POD4%20-%20Front.jpg" alt="" data-f="Products/PODS/POD4/1995 - POD4 - Front.jpg" data-size="320" onerror="wbsOff(this)">1995 - POD4 - Front.jpg</a><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD4/1995%20-%20POD4%20-%20Information%20Sheet.jpg"><img loading="lazy" src="1995%20-%20POD4%20-%20Information%20Sheet.jpg" alt="" data-f="Products/PODS/POD4/1995 - POD4 - Information Sheet.jpg" data-size="320" onerror="wbsOff(this)">1995 - POD4 - Information Sheet.jpg</a><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD4/1995%20-%20POD4%20-%20Rear.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/WardBeckSystems/PRODUCTS.PODS/main/POD4/1995%20-%20POD4%20-%20Rear.jpg" alt="" data-f="Products/PODS/POD4/1995 - POD4 - Rear.jpg" data-size="320" onerror="wbsOff(this)">1995 - POD4 - Rear.jpg</a><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/SUBASSEMBLY/SUBASSEMBLY.SA14-306-POD4-Dual-Microphone-Preamplifier/KICAD/14-306/14-306-top.svg"><img loading="lazy" src="https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/SUBASSEMBLY/SUBASSEMBLY.SA14-306-POD4-Dual-Microphone-Preamplifier/KICAD/14-306/14-306-top.svg" alt="" data-f="Engineering/PCB/14-306 - POD4 DUAL MICROPHONE PRAMPLIFIER/14-306-top.svg" data-size="320" onerror="wbsOff(this)">14-306-top.svg</a><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/SUBASSEMBLY/SUBASSEMBLY.SA14-306-POD4-Dual-Microphone-Preamplifier/KICAD/14-306/14-306-bottom.svg"><img loading="lazy" src="https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/SUBASSEMBLY/SUBASSEMBLY.SA14-306-POD4-Dual-Microphone-Preamplifier/KICAD/14-306/14-306-bottom.svg" alt="" data-f="Engineering/PCB/14-306 - POD4 DUAL MICROPHONE PRAMPLIFIER/14-306-bottom.svg" data-size="320" onerror="wbsOff(this)">14-306-bottom.svg</a></div>
+<script src="https://wardbecksystems.github.io/WBSps.ca/PAGES/wbs_spice.js"></script><h2>Pictures</h2><div class="thumbs"><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD4/1995%20-%20POD4%20-%20Front.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/WardBeckSystems/PRODUCTS.PODS/main/SIMULATION/assets/pod4-front.svg" alt="" data-f="Products/PODS/POD4/1995 - POD4 - Front.jpg" data-size="320" onerror="wbsOff(this)">1995 - POD4 - Front.jpg</a><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD4/1995%20-%20POD4%20-%20Information%20Sheet.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/WardBeckSystems/PRODUCTS.PODS/main/POD4/1995%20-%20POD4%20-%20Information%20Sheet.jpg" alt="" data-f="Products/PODS/POD4/1995 - POD4 - Information Sheet.jpg" data-size="320" onerror="wbsOff(this)">1995 - POD4 - Information Sheet.jpg</a><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD4/1995%20-%20POD4%20-%20Rear.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/WardBeckSystems/PRODUCTS.PODS/main/SIMULATION/assets/pod4-rear.svg" alt="" data-f="Products/PODS/POD4/1995 - POD4 - Rear.jpg" data-size="320" onerror="wbsOff(this)">1995 - POD4 - Rear.jpg</a><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/SUBASSEMBLY/SUBASSEMBLY.SA14-306-POD4-Dual-Microphone-Preamplifier/KICAD/14-306/14-306-top.svg"><img loading="lazy" src="https://raw.githubusercontent.com/WardBeckSystems/SUBASSEMBLY.SA14-306-POD4-Dual-Microphone-Preamplifier/main/KICAD/14-306/14-306-top.svg" alt="" data-f="Engineering/PCB/14-306 - POD4 DUAL MICROPHONE PRAMPLIFIER/14-306-top.svg" data-size="320" onerror="wbsOff(this)">14-306-top.svg</a><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/SUBASSEMBLY/SUBASSEMBLY.SA14-306-POD4-Dual-Microphone-Preamplifier/KICAD/14-306/14-306-bottom.svg"><img loading="lazy" src="https://raw.githubusercontent.com/WardBeckSystems/SUBASSEMBLY.SA14-306-POD4-Dual-Microphone-Preamplifier/main/KICAD/14-306/14-306-bottom.svg" alt="" data-f="Engineering/PCB/14-306 - POD4 DUAL MICROPHONE PRAMPLIFIER/14-306-bottom.svg" data-size="320" onerror="wbsOff(this)">14-306-bottom.svg</a></div>
 
 <p><a id="software"></a></p>
 <h2>Software</h2>
@@ -140,8 +142,8 @@ img.wbs-panel { background:#fff; border:1px solid var(--rule) } .wbs-panel-a:hov
 <tbody>
 <tr>
 <td>1995|28</td>
-<td><a href="../../../viewer.html?f=Products/PODS/POD4/1995%20-%20POD4%20-%20">1995 - POD4 - #ESP_OUT.txt</a></td>
-<td><a href="../../../viewer.html?f=Products/PODS/POD4/1995%20-%20POD4%20-%20">note</a></td>
+<td><a href="../viewer.html?f=../Products/PODS/POD4/1995%20-%20POD4%20-%20">1995 - POD4 - #ESP_OUT.txt</a></td>
+<td><a href="../viewer.html?f=../Products/PODS/POD4/1995%20-%20POD4%20-%20">note</a></td>
 </tr>
 <tr>
 <td>1995|28</td>
@@ -150,8 +152,8 @@ img.wbs-panel { background:#fff; border:1px solid var(--rule) } .wbs-panel-a:hov
 </tr>
 <tr>
 <td>1995|28</td>
-<td><a href="../../../viewer.html?f=Products/PODS/POD4/1995%20-%20POD4%20-%20POD4%20-%20">1995 - POD4 - POD4 - #ESP_OUT.TXT - DOCUMENT.docx</a></td>
-<td><a href="../../../viewer.html?f=Products/PODS/POD4/1995%20-%20POD4%20-%20POD4%20-%20">note</a></td>
+<td><a href="../viewer.html?f=../Products/PODS/POD4/1995%20-%20POD4%20-%20POD4%20-%20">1995 - POD4 - POD4 - #ESP_OUT.TXT - DOCUMENT.docx</a></td>
+<td><a href="../viewer.html?f=../Products/PODS/POD4/1995%20-%20POD4%20-%20POD4%20-%20">note</a></td>
 </tr>
 <tr>
 <td>1995|28</td>
@@ -416,226 +418,4 @@ img.wbs-panel { background:#fff; border:1px solid var(--rule) } .wbs-panel-a:hov
 <li>POD4SLK-CURVE-ISS2.cdr (30 Apr 2014) stacks the WHITE plate above the GREEN one. Its rear CAUTION block is still live text and runs off the panel when converted. — <code>#POD #SERIES/POD4 - #Master/POD4 - #Engineering/SILK/POD4SLK-CURVE-ISS2.cdr</code></li>
 <li>POD4SLKS.CDR (Jan 2008) is the earlier silk set, kept beside the 2014 issue. — <code>#POD #SERIES/POD4 - #Master/POD4 - #Engineering/SILK/POD4SLKS.CDR</code></li>
 <li>A hooked line ties each "48V" legend to its phantom LED rather than to the slide switch beside it. — <code>#POD #SERIES/POD4 - #Master/POD4 - #ARTWORK #DA #2016/POD4-FRONT&amp;REAR-SILK (CURVE).cdr</code></li>
-</ol>
-<details class="json"><summary>Contents (JSON)</summary><pre>{
- &quot;device&quot;: &quot;POD4&quot;,
- &quot;name&quot;: &quot;Dual Microphone Preamplifier&quot;,
- &quot;category&quot;: &quot;PODS&quot;,
- &quot;year&quot;: 1995,
- &quot;made_of&quot;: [
-  &quot;SA14-306&quot;
- ],
- &quot;documents&quot;: [
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1995 - POD4 - #ESP_OUT.txt&quot;,
-   &quot;year&quot;: 1995,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1995 - POD4 - FN3 &#x27;3RD PART FIELD&#x27; - DOCUMENT.docx&quot;,
-   &quot;year&quot;: 1995,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: [
-    &quot;dates&quot;
-   ]
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1995 - POD4 - Front.jpg&quot;,
-   &quot;year&quot;: 1995,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1995 - POD4 - Information Sheet.jpg&quot;,
-   &quot;year&quot;: 1995,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: [
-    &quot;dates&quot;
-   ]
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1995 - POD4 - POD4 - #ESP_OUT.TXT - DOCUMENT.docx&quot;,
-   &quot;year&quot;: 1995,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1995 - POD4 - POD4 - 14-306 - PCB.pcb&quot;,
-   &quot;year&quot;: 1995,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: [
-    &quot;dates&quot;,
-    &quot;title_block&quot;
-   ]
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1995 - POD4 - POD4 - DRAFTERR.LOG - DOCUMENT.docx&quot;,
-   &quot;year&quot;: 1995,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1995 - POD4 - POD4 - FAPOD4-1 - DRAWING (AUTOCAD).dwg&quot;,
-   &quot;year&quot;: 1995,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: [
-    &quot;dates&quot;
-   ]
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1995 - POD4 - POD4 - LMPOD4-4 - LAYOUT.dwg&quot;,
-   &quot;year&quot;: 1995,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1995 - POD4 - POD4 - P4REAR - DRAWING (AUTOCAD).dwg&quot;,
-   &quot;year&quot;: 1995,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1995 - POD4 - POD4 - POD4-1C - DRAWING (AUTOCAD).dwg&quot;,
-   &quot;year&quot;: 1995,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1995 - POD4 - POD4 - WPFRONT - LAYOUT.dwg&quot;,
-   &quot;year&quot;: 1995,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1995 - POD4 - Rear.jpg&quot;,
-   &quot;year&quot;: 1995,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1995 - POD4 - SCHEMATIC.wpd&quot;,
-   &quot;year&quot;: 1995,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: [
-    &quot;dates&quot;
-   ]
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1996 - POD4 - POD4 - 9MM3S01 - SCHEMATIC.dwg&quot;,
-   &quot;year&quot;: 1996,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1996 - POD4 - POD4 - FAPOD4 - DRAWING (AUTOCAD).dwg&quot;,
-   &quot;year&quot;: 1996,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: [
-    &quot;dates&quot;
-   ]
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1996 - POD4 - POD4 - LMPOD4-1 - WIRING.dwg&quot;,
-   &quot;year&quot;: 1996,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1996 - POD4 - POD4 - LMPOD4-2 - LAYOUT.dwg&quot;,
-   &quot;year&quot;: 1996,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1996 - POD4 - POD4 - LMPOD4-3 - LAYOUT.dwg&quot;,
-   &quot;year&quot;: 1996,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1996 - POD4 - POD4 - POD4-1A - DRAWING (AUTOCAD).dwg&quot;,
-   &quot;year&quot;: 1996,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1996 - POD4 - POD4 - POD4M01 - DRAWING (AUTOCAD).dwg&quot;,
-   &quot;year&quot;: 1996,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1996 - POD4 - POD4 - POD4M02 - DRAWING (AUTOCAD).dwg&quot;,
-   &quot;year&quot;: 1996,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1996 - POD4 - POD4 - POD4MAN.wpd&quot;,
-   &quot;year&quot;: 1996,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: [
-    &quot;sections&quot;
-   ]
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1996 - POD4 - POD4 - POD4MAN1 - LAYOUT.dwg&quot;,
-   &quot;year&quot;: 1996,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1996 - POD4 - POD4 - TRY.wpd&quot;,
-   &quot;year&quot;: 1996,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: [
-    &quot;sections&quot;
-   ]
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1997 - POD4 - POD4 - DUAL MICROPHONE PREAMPLIFIER - FRONT PANEL.wpd&quot;,
-   &quot;year&quot;: 1997,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: [
-    &quot;sections&quot;
-   ]
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1997 - POD4 - POD4 - POD4SLKF - DOCUMENT.cdr&quot;,
-   &quot;year&quot;: 1997,
-   &quot;pages&quot;: null,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1997 - POD4 - POD4 - POD4SLKS - DOCUMENT.cdr&quot;,
-   &quot;year&quot;: 1997,
-   &quot;pages&quot;: null,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/1997 - POD4 - POD4 - PODSLK - DOCUMENT.cdr&quot;,
-   &quot;year&quot;: 1997,
-   &quot;pages&quot;: null,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/2014 - POD4 - Manual (2).docx&quot;,
-   &quot;year&quot;: 2014,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: [
-    &quot;dates&quot;,
-    &quot;sections&quot;
-   ]
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD4/2014 - POD4 - Manual.docx&quot;,
-   &quot;year&quot;: 2014,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: [
-    &quot;dates&quot;,
-    &quot;sections&quot;
-   ]
-  }
- ]
-}</pre></details><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_reels.js" defer></script><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_panel.js"></script><link rel="stylesheet" href="https://wardbecksystems.github.io/WBSps.ca/_catalog/libcontrol/libcontrol.css"><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/libcontrol/react.js"></script><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/libcontrol/react-dom.js"></script><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/libcontrol/libcontrol.js"></script><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_live_panel.js"></script><div class="foot">An archive by Anthony Peter Kuzub · <a href="https://wbsps.kuzub.com">WBSps.Kuzub.com</a> · <a href="https://wbsps.ca">WBSps.ca</a><br><small>generated from POD4.md</small></div></article><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_scan.js?v=7792b3a7"></script></body></html>
+</ol><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_reels.js" defer></script><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_panel.js"></script><link rel="stylesheet" href="https://wardbecksystems.github.io/WBSps.ca/_catalog/libcontrol/libcontrol.css"><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/libcontrol/react.js"></script><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/libcontrol/react-dom.js"></script><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/libcontrol/libcontrol.js"></script><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_live_panel.js"></script><div class="foot">An archive by Anthony Peter Kuzub · <a href="https://wbsps.ca">WBSps.ca</a><br><small>generated from POD4.md</small></div></article><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_scan.js?v=875e922b"></script></body></html>

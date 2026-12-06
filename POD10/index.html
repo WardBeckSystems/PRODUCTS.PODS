@@ -6,8 +6,11 @@ body { margin:0; padding:28px 16px 60px; color:var(--ink); font:15px/1.55 "Couri
 .sheet { position:relative; max-width:8.5in; margin:0 auto; background:var(--paper);
   padding:clamp(24px,6vw,64px) clamp(18px,7vw,72px) 56px clamp(30px,9vw,92px);
   box-shadow:0 1px 0 #d8d4c6, 0 18px 40px rgba(0,0,0,.5) }
-.sheet::before { content:""; position:absolute; left:clamp(10px,2.6vw,28px); top:10%; bottom:10%; width:16px;
-  background:radial-gradient(circle, var(--desk) 7px, rgba(0,0,0,.18) 8px, transparent 9px) 0 0/16px 33.3% repeat-y }
+.sheet { min-height:11in }
+/* letter 3-hole punch: holes 4.25in apart (1.25, 5.5, 9.75in down), again on every 11in page of a long sheet */
+.sheet::before { content:""; position:absolute; left:clamp(10px,2.6vw,28px); top:0; bottom:0; width:16px;
+  background:radial-gradient(circle at 8px 1.25in, var(--desk) 7px, rgba(0,0,0,.18) 8px, transparent 9px), radial-gradient(circle at 8px 5.5in, var(--desk) 7px, rgba(0,0,0,.18) 8px, transparent 9px), radial-gradient(circle at 8px 9.75in, var(--desk) 7px, rgba(0,0,0,.18) 8px, transparent 9px);
+  background-size:16px 11in; background-repeat:repeat-y }
 .top { display:flex; flex-wrap:wrap; gap:4px 16px; margin-bottom:18px; color:var(--faint) }
 a { color:var(--link); text-underline-offset:3px; text-decoration-thickness:1px } a:hover { background:var(--hl) }
 h1 { font-size:20px; margin:0 0 14px; text-transform:uppercase; letter-spacing:.04em; text-decoration:underline; text-underline-offset:5px }
@@ -28,10 +31,9 @@ blockquote { margin:6px 0; padding-left:12px; border-left:2px solid var(--rule);
 .sheet details.json pre { max-height:420px; overflow:auto; font-size:12px; background:#f1ede0; padding:8px; white-space:pre }
 .sheet details.json pre { max-height:420px; overflow:auto; font-size:12px; background:#f1ede0; padding:8px; white-space:pre }
 .wbs-conn { display:flex; gap:16px; align-items:flex-start } .wbs-conn .wbs-panel { flex:none; width:96px; height:auto; margin-top:6px }
-.wbs-face { flex:none; display:flex; flex-direction:column; gap:8px; align-items:center } .wbs-face .wbs-live:not(:empty) + svg.wbs-panel { display:none }
+.wbs-face { flex:none; display:flex; flex-direction:column; gap:8px; align-items:center } .wbs-face .wbs-live:not(:empty) + .wbs-panel { display:none }
 .wbs-face .flip { font-size:12px; cursor:pointer; color:var(--link); text-decoration:underline; background:none; border:0; font-family:inherit }
-.wbs-conn .wbs-main { flex:1; min-width:0 } .wbs-panel.solo { width:110px; height:auto; display:block; margin:6px 0 12px }
-img.wbs-panel { background:#fff; border:1px solid var(--rule) } .wbs-panel-a:hover { background:none }
+.wbs-conn .wbs-main { flex:1; min-width:0 } svg.wbs-panel.solo { width:110px; height:auto; display:block; margin:6px 0 12px }
 @media (max-width:600px) { .wbs-conn .wbs-panel { width:58px } .wbs-conn { gap:8px } }
 .foot { margin-top:36px; text-align:center; color:var(--faint) }
 .sheet details { border-left:3px solid var(--rule); padding:2px 0 2px 12px; margin:8px 0 2px } .sheet details summary { cursor:pointer; font-weight:700 }
@@ -40,7 +42,7 @@ img.wbs-panel { background:#fff; border:1px solid var(--rule) } .wbs-panel-a:hov
   vertical-align:top; box-shadow:0 2px 6px rgba(0,0,0,.12) }
 @media (max-width:600px) { .sheet::before { display:none } table { font-size:12.5px } }
 </style><link rel="stylesheet" href="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_skin.css?v=a167fc3f" data-wbs-skin></head><body><article class="sheet"><div class="top"><a href="https://wardbecksystems.github.io/WBSps.ca/index.html">Index</a><a href="https://wardbecksystems.github.io/WBSps.ca/Home.html">Wiki home</a><a href="https://wardbecksystems.github.io/WBSps.ca/PAGES/Timeline.html">Timeline</a><a href="https://wardbecksystems.github.io/WBSps.ca/search.html">Search</a><a href="https://wardbecksystems.github.io/WBSps.ca/status.html">Status</a></div><h1>POD10 — Digital Audio Switcher</h1>
-<p><strong>▶ <a href="https://wardbecksystems.github.io/WBSps.ca/siumulation.html?plugin=pod10">Open the POD10 simulation</a></strong> — front panel, operator tutorial, one second in slow motion, block diagram, schematics and how each control drives the firmware</p>
+<p><strong>▶ <a href="../SIMULATION/?plugin=pod10">Open the POD10 simulation</a></strong> — front panel, operator tutorial, one second in slow motion, block diagram, schematics and how each control drives the firmware</p>
 <table>
 <thead>
 <tr>
@@ -59,7 +61,7 @@ img.wbs-panel { background:#fff; border:1px solid var(--rule) } .wbs-panel-a:hov
 </tr>
 <tr>
 <td>Try it</td>
-<td><a href="https://wardbecksystems.github.io/WBSps.ca/siumulation.html?plugin=pod10">full simulation: POD10</a> · <a href="https://wardbecksystems.github.io/WBSps.ca/kicad.html?m=POD10">KiCad symbol generator</a> · <a href="../../../_packages/POD10.zip">download package (zip)</a></td>
+<td><a href="../SIMULATION/?plugin=pod10">full simulation: POD10</a> · <a href="https://wardbecksystems.github.io/WBSps.ca/kicad.html?m=POD10">KiCad symbol generator</a> · <a href="https://github.com/WardBeckSystems/PRODUCTS.PODS/archive/refs/heads/main.zip">download package (zip)</a></td>
 </tr>
 <tr>
 <td>Earliest dated evidence</td>
@@ -79,18 +81,18 @@ img.wbs-panel { background:#fff; border:1px solid var(--rule) } .wbs-panel-a:hov
 </tr>
 <tr>
 <td>Variants</td>
-<td><a href="https://wardbecksystems.github.io/WBSps.ca/PAGES/POD10A.html">POD10A</a></td>
+<td><a href="../POD10A/index.html">POD10A</a></td>
 </tr>
 <tr>
 <td>Folder</td>
-<td><a href="index.html">Products/PODS/POD10</a></td>
+<td>Products/PODS/POD10</td>
 </tr>
 </tbody>
 </table>
 <h2>Front panel</h2>
 <p><svg class="wbs-panel solo" data-m="POD10" data-n="Digital Audio Switcher" data-cat="PODS" role="img" aria-label="POD10 front panel"></svg></p>
 <h2>Pinout &amp; connections</h2>
-<p><em>No page of its own numbers POD10's contacts: these are its variant <a href="https://wardbecksystems.github.io/WBSps.ca/PAGES/POD10A.html">POD10A</a>'s, drawn faded — not confirmed for POD10.</em></p>
+<p><em>No page of its own numbers POD10's contacts: these are its variant <a href="../POD10A/index.html">POD10A</a>'s, drawn faded — not confirmed for POD10.</em></p>
 <div class="wbs-pinout" style="display:flex;flex-direction:column;gap:14px;margin:8px 0 14px"><div style="display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-start"><svg class="wp" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 292 243" width="292" height="243" role="img" aria-label="POD10 edge connector, numbered contacts" style="width:100%;max-width:292px;height:auto;background:#fbfaf4"><style>.wp text{font-family:"Courier Prime","Courier New",Courier,monospace;fill:#1f1e1c;font-size:12px} .wp .f{fill:#6d6a63;font-size:10.5px} .wp .h{font-size:12.5px;font-weight:700;letter-spacing:.04em} .wp .b{font-size:17px;font-weight:700} .wp a text{fill:#1f3f6b;text-decoration:underline} .wp a:hover rect{fill:#efe9d2}</style><text x="4" y="16" class="h" text-anchor="start">EDGE CONNECTOR · 1–9</text><text x="4" y="32" class="f" text-anchor="start">NUMBERED SIDE · AS ON POD10A</text><rect x="4" y="40" width="49" height="195" fill="#efe9d2" stroke="#cfcabc"/><g opacity=".62"><title>1: ST BYTE
 named, kind not clear · confidence variant (from a variant)
 table · 2014 - POD10A - MANUAL (2).docx, p. 1</title><rect x="14" y="46" width="30" height="15" rx="1.5" fill="#efece3" stroke="#1f1e1c" stroke-width="1.5" stroke-dasharray="3 2"/><text x="29" y="58" text-anchor="middle" style="font-weight:700;fill:#1f1e1c">1</text><text x="54" y="58" text-anchor="start">ST BYTE</text><circle cx="284" cy="54" r="3.6" fill="none" stroke="#1f1e1c" stroke-width="1" stroke-dasharray="1.6 1.4"/></g><g opacity=".62"><title>2: ND BYTE
@@ -118,7 +120,7 @@ table · 2014 - POD10A - MANUAL (2).docx, p. 1</title><rect x="14" y="214" width
 <details><summary>Pin evidence — 9 contacts</summary><table><tr><th>Pin</th><th>Signal</th><th>Kind</th><th>Confidence</th><th>Read from</th><th>Source</th></tr><tr><td>1</td><td>ST BYTE</td><td>named, kind not clear</td><td>variant</td><td>table</td><td><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10A/2014%20-%20POD10A%20-%20MANUAL%20(2).docx">2014 - POD10A - MANUAL (2).docx</a>, p. 1</td></tr><tr><td>2</td><td>ND BYTE</td><td>named, kind not clear</td><td>variant</td><td>table</td><td><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10A/2014%20-%20POD10A%20-%20MANUAL%20(2).docx">2014 - POD10A - MANUAL (2).docx</a>, p. 1</td></tr><tr><td>3</td><td>V P-P</td><td>named, kind not clear</td><td>variant</td><td>table</td><td><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10A/2014%20-%20POD10A%20-%20MANUAL%20(2).docx">2014 - POD10A - MANUAL (2).docx</a>, p. 1</td></tr><tr><td>4</td><td>INPUT 4</td><td>audio in</td><td>variant</td><td>table</td><td><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10A/2014%20-%20POD10A%20-%20MANUAL%20(2).docx">2014 - POD10A - MANUAL (2).docx</a>, p. 1</td></tr><tr><td>5</td><td>INPUT 5</td><td>audio in</td><td>variant</td><td>table</td><td><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10A/2014%20-%20POD10A%20-%20MANUAL%20(2).docx">2014 - POD10A - MANUAL (2).docx</a>, p. 1</td></tr><tr><td>6</td><td>INPUT 6</td><td>audio in</td><td>variant</td><td>table</td><td><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10A/2014%20-%20POD10A%20-%20MANUAL%20(2).docx">2014 - POD10A - MANUAL (2).docx</a>, p. 1</td></tr><tr><td>7</td><td>INPUT 7</td><td>audio in</td><td>variant</td><td>table</td><td><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10A/2014%20-%20POD10A%20-%20MANUAL%20(2).docx">2014 - POD10A - MANUAL (2).docx</a>, p. 1</td></tr><tr><td>8</td><td>INPUT 8</td><td>audio in</td><td>variant</td><td>table</td><td><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10A/2014%20-%20POD10A%20-%20MANUAL%20(2).docx">2014 - POD10A - MANUAL (2).docx</a>, p. 1</td></tr><tr><td>9</td><td>GND</td><td>ground / common</td><td>variant</td><td>table</td><td><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10A/2014%20-%20POD10A%20-%20MANUAL%20(2).docx">2014 - POD10A - MANUAL (2).docx</a>, p. 1</td></tr></table></details>
 
 <p><a id="software"></a></p>
-<h2>Pictures</h2><div class="thumbs"><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10/2014%20-%20POD10%20-%20Front.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/WardBeckSystems/PRODUCTS.PODS/main/POD10/2014%20-%20POD10%20-%20Front.jpg" alt="" data-f="Products/PODS/POD10/2014 - POD10 - Front.jpg" data-size="320" onerror="wbsOff(this)">2014 - POD10 - Front.jpg</a><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10/2014%20-%20POD10%20-%20Rear.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/WardBeckSystems/PRODUCTS.PODS/main/POD10/2014%20-%20POD10%20-%20Rear.jpg" alt="" data-f="Products/PODS/POD10/2014 - POD10 - Rear.jpg" data-size="320" onerror="wbsOff(this)">2014 - POD10 - Rear.jpg</a></div><h2>Software</h2>
+<h2>Pictures</h2><div class="thumbs"><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10/2014%20-%20POD10%20-%20Front.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/WardBeckSystems/PRODUCTS.PODS/main/SIMULATION/assets/pod10-front.svg" alt="" data-f="Products/PODS/POD10/2014 - POD10 - Front.jpg" data-size="320" onerror="wbsOff(this)">2014 - POD10 - Front.jpg</a><a href="https://wardbecksystems.github.io/WBSps.ca/viewer.html?f=Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10/2014%20-%20POD10%20-%20Rear.jpg"><img loading="lazy" src="https://raw.githubusercontent.com/WardBeckSystems/PRODUCTS.PODS/main/SIMULATION/assets/pod10-rear.svg" alt="" data-f="Products/PODS/POD10/2014 - POD10 - Rear.jpg" data-size="320" onerror="wbsOff(this)">2014 - POD10 - Rear.jpg</a></div><h2>Software</h2>
 <p><em>What runs on the POD10: every programmable part and the version Ward-Beck released for it, from the <a href="https://wardbecksystems.github.io/WBSps.ca/PAGES/Software.html">engineering software listings</a> (the FULL HISTORY workbook, kept to 2018|51).</em></p>
 <table>
 <thead>
@@ -244,24 +246,4 @@ table · 2014 - POD10A - MANUAL (2).docx, p. 1</title><rect x="14" y="214" width
 <li>Every file named POD10-REAR in POD10 - #SILK and #Master/ARTWORK is the 8-input POD10A rear; the only 6-input rear silk is OLD ISSUSES/POD10SLK.CDR (live text, saved Oct 1 2015). — <code>#POD #SERIES/XXX - POD10 - #Master #OBSOLETE/POD10 - #Engineering/POD10 - #SILK/OLD ISSUSES/POD10SLK.CDR</code></li>
 <li>POD10SLK.CDR draws no outline or connector holes on the rear: only labels and two mounting crosshairs, so the terminal strips, DE9, fuse and cord are placed from the POD10.pdf illustration. — <code>#POD #SERIES/XXX - POD10 - #Master #OBSOLETE/POD10 - #Engineering/POD10 - #SILK/OLD ISSUSES/POD10.pdf</code></li>
 <li>The folder name “OLD ISSUSES” is misspelled. — <code>#POD #SERIES/XXX - POD10 - #Master #OBSOLETE/POD10 - #Engineering/POD10 - #SILK/OLD ISSUSES/POD10SLK.CDR</code></li>
-</ol>
-<details class="json"><summary>Contents (JSON)</summary><pre>{
- &quot;device&quot;: &quot;POD10&quot;,
- &quot;name&quot;: &quot;Digital Audio Switcher&quot;,
- &quot;category&quot;: &quot;PODS&quot;,
- &quot;year&quot;: 2013,
- &quot;documents&quot;: [
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD10/2014 - POD10 - Front.jpg&quot;,
-   &quot;year&quot;: 2014,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  },
-  {
-   &quot;file&quot;: &quot;Products/PODS/POD10/2014 - POD10 - Rear.jpg&quot;,
-   &quot;year&quot;: 2014,
-   &quot;pages&quot;: 1,
-   &quot;holds&quot;: []
-  }
- ]
-}</pre></details><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_reels.js" defer></script><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_panel.js"></script><div class="foot">An archive by Anthony Peter Kuzub · <a href="https://wbsps.kuzub.com">WBSps.Kuzub.com</a> · <a href="https://wbsps.ca">WBSps.ca</a><br><small>generated from POD10.md</small></div></article><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_scan.js?v=7792b3a7"></script></body></html>
+</ol><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_reels.js" defer></script><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_panel.js"></script><div class="foot">An archive by Anthony Peter Kuzub · <a href="https://wbsps.ca">WBSps.ca</a><br><small>generated from POD10.md</small></div></article><script src="https://wardbecksystems.github.io/WBSps.ca/_catalog/wbs_scan.js?v=875e922b"></script></body></html>

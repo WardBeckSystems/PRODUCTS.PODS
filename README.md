@@ -4,48 +4,48 @@ The Ward-Beck Systems POD series: small single-function audio interfaces and amp
 
 | POD | What it is |
 |---|---|
-| [POD1](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD1.html) | Bi-Directional Audio Interface |
-| [POD10](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD10.html) | Digital Audio Switcher |
-| [POD10A](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD10A.html) | AES Switcher |
-| [POD11A](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD11A.html) | Digital Stereo Loudness Meter |
-| [POD12](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD12.html) | Digital Audio Distribution Amplifier |
-| [POD12A](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD12A.html) | Digital Audio DA |
-| [POD13A](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD13A.html) | Dual Digital-Analog Converter |
-| [POD14A](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD14A.html) | Dual Analog To Digital Converter |
-| [POD14B](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD14B.html) | Dual Analog To Digital Converter |
-| [POD15A](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD15A.html) | Analog Video Distribution Amplifier |
-| [POD16](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD16.html) | Stereo Audio Fader |
-| [POD17](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD17.html) | Digital Audio Distribution Amplifier |
-| [POD18](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD18.html) | Quad Audio Interface |
-| [POD2](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD2.html) | Stereo Audio Switcher |
-| [POD22](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD22.html) | Stereo Loudness Meter |
-| [POD22A](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD22A.html) | Stereo Loudness Meter |
-| [POD24](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD24.html) | Power Amplifier |
-| [POD25](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD25.html) | Silence Detector |
-| [POD26](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD26.html) | Audio Level Amplifier |
-| [POD27](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD27.html) | Audio Muxer |
-| [POD28](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD28.html) | HD-SDI Distribution Amplifier |
-| [POD29](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD29.html) | Regulated Power Supply |
-| [POD3](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD3.html) | Stereo Level VU Meter |
-| [POD30](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD30.html) | 4x1 HD-SDI Switcher |
-| [POD31](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD31.html) | SD/HD-SDI AES Demuxer |
-| [POD32](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD32.html) | MD-SDI AES Muxer |
-| [POD33](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD33.html) | AES DARS Tone Generator |
-| [POD34](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD34.html) | 30 Watt Class D Amplifier With Digital & Analog Input |
-| [POD3A](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD3A.html) | Analog Stereo Loudness Meter |
-| [POD4](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD4.html) | Dual Microphone Preamplifier |
-| [POD5](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD5.html) | Dual Headset Amplifier |
-| [POD5A](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD5A.html) | Dual Headset Amplifier |
-| [POD5B](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD5B.html) | Dual Headset Amplifier |
-| [POD6](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD6.html) | Miniature Stereo Headphone Module |
-| [POD6B](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD6B.html) | Miniature Stereo Headphone Module |
-| [POD6C](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD6C.html) | Miniature Stereo Headphone Module |
-| [POD7](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD7.html) | Universal Interface |
-| [POD7A](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD7A.html) | Universal Interface |
-| [POD7B](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD7B.html) | Universal Interface |
-| [POD8](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD8.html) | Stereo Distribution Amplifier |
-| [POD8A](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD8A.html) | Analog Audio Distribution Amplifier |
-| [POD9](https://wardbecksystems.github.io/WBSps.ca/PAGES/POD9.html) | Video Switcher |
+| [POD1](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD1/index.html) | Bi-Directional Audio Interface |
+| [POD10](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10/index.html) | Digital Audio Switcher |
+| [POD10A](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD10A/index.html) | AES Switcher |
+| [POD11A](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD11A/index.html) | Digital Stereo Loudness Meter |
+| [POD12](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD12/index.html) | Digital Audio Distribution Amplifier |
+| [POD12A](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD12A/index.html) | Digital Audio DA |
+| [POD13A](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD13A/index.html) | Dual Digital-Analog Converter |
+| [POD14A](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD14A/index.html) | Dual Analog To Digital Converter |
+| [POD14B](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD14B/index.html) | Dual Analog To Digital Converter |
+| [POD15A](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD15A/index.html) | Analog Video Distribution Amplifier |
+| [POD16](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD16/index.html) | Stereo Audio Fader |
+| [POD17](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD17/index.html) | Digital Audio Distribution Amplifier |
+| [POD18](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD18/index.html) | Quad Audio Interface |
+| [POD2](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD2/index.html) | Stereo Audio Switcher |
+| [POD22](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD22/index.html) | Stereo Loudness Meter |
+| [POD22A](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD22A/index.html) | Stereo Loudness Meter |
+| [POD24](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD24/index.html) | Power Amplifier |
+| [POD25](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD25/index.html) | Silence Detector |
+| [POD26](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD26/index.html) | Audio Level Amplifier |
+| [POD27](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD27/index.html) | Audio Muxer |
+| [POD28](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD28/index.html) | HD-SDI Distribution Amplifier |
+| [POD29](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD29/index.html) | Regulated Power Supply |
+| [POD3](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD3/index.html) | Stereo Level VU Meter |
+| [POD30](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD30/index.html) | 4x1 HD-SDI Switcher |
+| [POD31](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD31/index.html) | SD/HD-SDI AES Demuxer |
+| [POD32](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD32/index.html) | MD-SDI AES Muxer |
+| [POD33](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD33/index.html) | AES DARS Tone Generator |
+| [POD34](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD34/index.html) | 30 Watt Class D Amplifier With Digital & Analog Input |
+| [POD3A](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD3A/index.html) | Analog Stereo Loudness Meter |
+| [POD4](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD4/index.html) | Dual Microphone Preamplifier |
+| [POD5](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD5/index.html) | Dual Headset Amplifier |
+| [POD5A](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD5A/index.html) | Dual Headset Amplifier |
+| [POD5B](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD5B/index.html) | Dual Headset Amplifier |
+| [POD6](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD6/index.html) | Miniature Stereo Headphone Module |
+| [POD6B](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD6B/index.html) | Miniature Stereo Headphone Module |
+| [POD6C](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD6C/index.html) | Miniature Stereo Headphone Module |
+| [POD7](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD7/index.html) | Universal Interface |
+| [POD7A](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD7A/index.html) | Universal Interface |
+| [POD7B](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD7B/index.html) | Universal Interface |
+| [POD8](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD8/index.html) | Stereo Distribution Amplifier |
+| [POD8A](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD8A/index.html) | Analog Audio Distribution Amplifier |
+| [POD9](https://wardbecksystems.github.io/WBSps.ca/Github.WardBeckSystems/PRODUCTS/PRODUCTS.PODS/POD9/index.html) | Video Switcher |
 
 <!-- mechanical: tools/mech_parts.py -->
 ## Mechanical parts
