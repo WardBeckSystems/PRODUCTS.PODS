@@ -16,6 +16,12 @@ tags: ["software"]
 
 <a id="software"></a>
 
+<!-- listings: Filtered Growth -->
+
+**For sale:** [1 listing seen for sale, pictures at full size](LISTINGS/README.md)
+
+<!-- /listings -->
+
 ## Software
 
 _What runs on the POD14: every programmable part and the version Ward-Beck released for it, from the [engineering software listings](https://wardbecksystems.github.io/WBSps.ca/PAGES/Software.html) (the FULL HISTORY workbook, kept to 2018|51)._
