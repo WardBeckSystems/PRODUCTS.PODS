@@ -24,6 +24,12 @@ tags: ["product", "pods", "2010s"]
 | Variants | [POD22A](../POD22A/README.md) |
 | Folder | [Products/PODS/POD22](../Products/PODS/POD22/) |
 
+<!-- listings: Filtered Growth -->
+
+**For sale:** [3 listings seen for sale, pictures at full size](LISTINGS/README.md)
+
+<!-- /listings -->
+
 ## Front panel
 
 <svg class="wbs-panel solo" data-m="POD22" data-n="Stereo Loudness Meter" data-cat="PODS" role="img" aria-label="POD22 front panel"></svg>
