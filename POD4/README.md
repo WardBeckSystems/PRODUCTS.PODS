@@ -23,6 +23,12 @@ tags: ["product", "pods", "1990s"]
 | All years found | [1995\|28](https://wardbecksystems.github.io/WBSps.ca/PAGES/Year-1995.html), [1996\|29](https://wardbecksystems.github.io/WBSps.ca/PAGES/Year-1996.html), [1997\|30](https://wardbecksystems.github.io/WBSps.ca/PAGES/Year-1997.html), [2014\|47](https://wardbecksystems.github.io/WBSps.ca/PAGES/Year-2014.html) |
 | Folder | [Products/PODS/POD4](../Products/PODS/POD4/) |
 
+<!-- listings: Filtered Growth -->
+
+**For sale:** [2 listings seen for sale, pictures at full size](LISTINGS/README.md)
+
+<!-- /listings -->
+
 ## Connections
 
 _What it is made of and what it is part of._
