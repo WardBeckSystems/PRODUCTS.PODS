@@ -24,6 +24,12 @@ tags: ["product", "pods", "2010s"]
 | Variants | [POD14B](../POD14B/README.md) |
 | Folder | [Products/PODS/POD14A](../Products/PODS/POD14A/) |
 
+<!-- listings: Filtered Growth -->
+
+**For sale:** [1 listing seen for sale, pictures at full size](LISTINGS/README.md)
+
+<!-- /listings -->
+
 ## Front panel
 
 <svg class="wbs-panel solo" data-m="POD14A" data-n="Dual Analog To Digital Converter" data-cat="PODS" role="img" aria-label="POD14A front panel"></svg>
