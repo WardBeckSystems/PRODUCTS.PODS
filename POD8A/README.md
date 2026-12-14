@@ -24,6 +24,12 @@ tags: ["product", "pods", "2010s"]
 | Variants | [POD8](../POD8/README.md) |
 | Folder | [Products/PODS/POD8A](../Products/PODS/POD8A/) |
 
+<!-- listings: Filtered Growth -->
+
+**For sale:** [2 listings seen for sale, pictures at full size](LISTINGS/README.md)
+
+<!-- /listings -->
+
 ## Front panel
 
 <svg class="wbs-panel solo" data-m="POD8A" data-n="Analog Audio Distribution Amplifier" data-cat="PODS" role="img" aria-label="POD8A front panel"></svg>
