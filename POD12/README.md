@@ -24,6 +24,12 @@ tags: ["product", "pods", "2010s"]
 | Variants | [POD12A](../POD12A/README.md) |
 | Folder | [Products/PODS/POD12](../Products/PODS/POD12/) |
 
+<!-- listings: Filtered Growth -->
+
+**For sale:** [3 listings seen for sale, pictures at full size](LISTINGS/README.md)
+
+<!-- /listings -->
+
 ## Front panel
 
 <svg class="wbs-panel solo" data-m="POD12" data-n="Digital Audio Distribution Amplifier" data-cat="PODS" role="img" aria-label="POD12 front panel"></svg>
