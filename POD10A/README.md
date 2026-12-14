@@ -24,6 +24,12 @@ tags: ["product", "pods", "2010s"]
 | Variants | [POD10](../POD10/README.md) |
 | Folder | [Products/PODS/POD10A](../Products/PODS/POD10A/) |
 
+<!-- listings: Filtered Growth -->
+
+**For sale:** [1 listing seen for sale, pictures at full size](LISTINGS/README.md)
+
+<!-- /listings -->
+
 ## Front panel
 
 <svg class="wbs-panel solo" data-m="POD10A" data-n="AES Switcher" data-cat="PODS" role="img" aria-label="POD10A front panel"></svg>
