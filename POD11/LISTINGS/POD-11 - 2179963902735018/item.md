@@ -1,6 +1,6 @@
 # POD-11 - PODS AES Digital Audio Monitor Balanced Analog DAC - 2179963902735018
 
-**LIVE** · CA$352 · 2026|59-12-14 · Boucherville, QC
+**ENDED** · CA$352 · 2026|59-12-14 · Boucherville, QC
 
 _Ward Beck PODS POD-11 AES Digital Audio Monitor Balanced Analog DAC Converter - Broadcast Grade_
 

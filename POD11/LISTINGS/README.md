@@ -4,7 +4,7 @@
 
 ## POD-11 - PODS AES Digital Audio Monitor Balanced Analog DAC - 2179963902735018
 
-**LIVE** · CA$352 · 2026|59-12-14 · Boucherville, QC · [details](<POD-11 - 2179963902735018/item.md>)
+**ENDED** · CA$352 · 2026|59-12-14 · Boucherville, QC · [details](<POD-11 - 2179963902735018/item.md>)
 
 <a href="POD-11%20-%202179963902735018/2179963902735018%20-%2001.jpg"><img src="POD-11%20-%202179963902735018/2179963902735018%20-%2001.jpg" width="200" alt="POD-11 - PODS AES Digital Audio Monitor Balanced Analog DAC - 2179963902735018 - 01.jpg"></a>
 <a href="POD-11%20-%202179963902735018/2179963902735018%20-%2002.jpg"><img src="POD-11%20-%202179963902735018/2179963902735018%20-%2002.jpg" width="200" alt="POD-11 - PODS AES Digital Audio Monitor Balanced Analog DAC - 2179963902735018 - 02.jpg"></a>
