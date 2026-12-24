@@ -16,6 +16,13 @@ _PODS by Ward-Beck Systems POD-19 SDI-AES Demuxer_
 |---|---|---|
 | 2026|59-12-14 | 99.95 USD | LIVE |
 | 2026|59-12-14 | 143.75 CAD | LIVE |
+| 2026|59-12-15 | 144.19 CAD | LIVE |
+| 2026|59-12-16 | 144.17 CAD | LIVE |
+| 2026|59-12-17 | 144.76 CAD | LIVE |
+| 2026|59-12-18 | 144.34 CAD | LIVE |
+| 2026|59-12-19 | 144.24 CAD | LIVE |
+| 2026|59-12-22 | 143.66 CAD | LIVE |
+| 2026|59-12-23 | 143.41 CAD | LIVE |
 
 ## Description
 
