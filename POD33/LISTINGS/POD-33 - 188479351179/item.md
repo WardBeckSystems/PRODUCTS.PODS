@@ -1,4 +1,4 @@
-# POD-33+POD33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179
+# POD-33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179
 
 **SOLD** · US $41.97or Best Offer · 2026|59-12-14
 
@@ -16,6 +16,8 @@ _Ward-Beck Systems POD33 AES-EBU Digital Audio Reference Signal (DARS) generator
 |---|---|---|
 | 2026|59-09-17 | 41.97 USD | SOLD |
 | 2026|59-12-14 | 60.36 CAD | SOLD |
+| 2026|59-12-15 | 60.55 CAD | SOLD |
+| 2026|59-12-16 | 60.54 CAD | SOLD |
 
 ## Description
 
@@ -46,11 +48,11 @@ Light rack wear only
 
 Dependable Ward-Beck digital reference generator—ready for studio or broadcast use.
 
-![POD-33+POD33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 01.jpg](<188479351179 - 01.jpg>)
-![POD-33+POD33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 02.jpg](<188479351179 - 02.jpg>)
-![POD-33+POD33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 03.jpg](<188479351179 - 03.jpg>)
-![POD-33+POD33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 04.jpg](<188479351179 - 04.jpg>)
-![POD-33+POD33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 05.jpg](<188479351179 - 05.jpg>)
-![POD-33+POD33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 06.jpg](<188479351179 - 06.jpg>)
-![POD-33+POD33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 07.jpg](<188479351179 - 07.jpg>)
-![POD-33+POD33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 08.jpg](<188479351179 - 08.jpg>)
+![POD-33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 01.jpg](<188479351179 - 01.jpg>)
+![POD-33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 02.jpg](<188479351179 - 02.jpg>)
+![POD-33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 03.jpg](<188479351179 - 03.jpg>)
+![POD-33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 04.jpg](<188479351179 - 04.jpg>)
+![POD-33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 05.jpg](<188479351179 - 05.jpg>)
+![POD-33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 06.jpg](<188479351179 - 06.jpg>)
+![POD-33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 07.jpg](<188479351179 - 07.jpg>)
+![POD-33 - POD33 AES-EBU Digital Audio Reference Signal (DARS - 188479351179 - 08.jpg](<188479351179 - 08.jpg>)
