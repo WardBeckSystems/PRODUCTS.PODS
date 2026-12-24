@@ -1,0 +1,4 @@
+[submodule "POD10A"]
+	path = POD10A
+	url = https://github.com/WardBeckSystems/POD10A.AES-Switcher.git
+	branch = main
