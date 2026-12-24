@@ -16,6 +16,13 @@ _Ward-Beck Systems POD-12A Digital Audio DA w/Green Phoenix Connectors_
 |---|---|---|
 | 2026|59-12-14 | 75.00 USD | LIVE |
 | 2026|59-12-14 | 107.87 CAD | LIVE |
+| 2026|59-12-15 | 108.20 CAD | LIVE |
+| 2026|59-12-16 | 108.18 CAD | LIVE |
+| 2026|59-12-17 | 108.62 CAD | LIVE |
+| 2026|59-12-18 | 108.31 CAD | LIVE |
+| 2026|59-12-19 | 108.23 CAD | LIVE |
+| 2026|59-12-22 | 107.80 CAD | LIVE |
+| 2026|59-12-23 | 107.61 CAD | LIVE |
 
 ## Description
 
