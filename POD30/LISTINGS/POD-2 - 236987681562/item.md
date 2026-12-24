@@ -16,6 +16,13 @@ _Ward-Beck System PODS | POD-30 HD-SDI 4x1 Switcher & POD-2 Stereo Audio Switche
 |---|---|---|
 | 2026|59-12-14 | 14.99 USD | LIVE |
 | 2026|59-12-14 | 129.38 CAD | LIVE |
+| 2026|59-12-15 | 129.78 CAD | LIVE |
+| 2026|59-12-16 | 129.76 CAD | LIVE |
+| 2026|59-12-17 | 130.29 CAD | LIVE |
+| 2026|59-12-18 | 129.91 CAD | LIVE |
+| 2026|59-12-19 | 144.24 CAD | LIVE |
+| 2026|59-12-22 | 122.11 CAD | LIVE |
+| 2026|59-12-23 | 121.90 CAD | LIVE |
 
 ## Description
 
