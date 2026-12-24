@@ -16,6 +16,13 @@ _PODS by Ward-Beck Systems POD-1 Bi-Directional Audio Interface QTY 2 in Rack_
 |---|---|---|
 | 2026|59-12-14 | 39.99 USD | LIVE |
 | 2026|59-12-14 | 57.51 CAD | LIVE |
+| 2026|59-12-15 | 57.69 CAD | LIVE |
+| 2026|59-12-16 | 57.68 CAD | LIVE |
+| 2026|59-12-17 | 57.92 CAD | LIVE |
+| 2026|59-12-18 | 57.75 CAD | LIVE |
+| 2026|59-12-19 | 57.71 CAD | LIVE |
+| 2026|59-12-22 | 57.48 CAD | LIVE |
+| 2026|59-12-23 | 57.38 CAD | LIVE |
 
 ## Description
 
