@@ -1,6 +1,6 @@
 # POD-22 - Loudness Meter - 25337497
 
-**SOLD** · $290.80 · 2019|52-06-11 · Toronto, Canada
+**SOLD** · $290.74 · 2019|52-06-11 · Toronto, Canada
 
 _Ward-Beck Systems POD-22 Loudness Meter_
 
@@ -8,6 +8,19 @@ _Ward-Beck Systems POD-22 Loudness Meter_
 - Seen on: Reverb
 - Condition: Very Good
 - Link: https://reverb.com/item/25337497-ward-beck-systems-pod-22-loudness-meter
+
+## Prices
+
+| Date | Price | State |
+|---|---|---|
+| 2026|59-12-14 | 288.73 USD | SOLD |
+| 2026|59-12-14 | 289.23 USD | SOLD |
+| 2026|59-12-14 | 289.47 USD | SOLD |
+| 2026|59-12-14 | 289.83 USD | SOLD |
+| 2026|59-12-14 | 289.99 USD | SOLD |
+| 2026|59-12-14 | 290.18 USD | SOLD |
+| 2026|59-12-14 | 290.74 USD | SOLD |
+| 2026|59-12-14 | 290.80 USD | SOLD |
 
 ## Description
 

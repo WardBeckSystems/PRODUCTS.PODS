@@ -18,7 +18,7 @@
 
 ## POD-22 - Loudness Meter - 25337497
 
-**SOLD** · $290.80 · 2019|52-06-11 · Toronto, Canada · [details](<POD-22 - 25337497/item.md>)
+**SOLD** · $290.74 · 2019|52-06-11 · Toronto, Canada · [details](<POD-22 - 25337497/item.md>)
 
 <a href="POD-22%20-%2025337497/25337497%20-%2001.jpg"><img src="POD-22%20-%2025337497/25337497%20-%2001.jpg" width="200" alt="POD-22 - Loudness Meter - 25337497 - 01.jpg"></a>
 <a href="POD-22%20-%2025337497/25337497%20-%2002.jpg"><img src="POD-22%20-%2025337497/25337497%20-%2002.jpg" width="200" alt="POD-22 - Loudness Meter - 25337497 - 02.jpg"></a>
