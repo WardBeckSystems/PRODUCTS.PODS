@@ -16,6 +16,13 @@ _Ward-Beck Systems PODS POD-12 digital audio distribution AMPLIFER_
 |---|---|---|
 | 2026|59-12-14 | 149.99 USD | LIVE |
 | 2026|59-12-14 | 215.72 CAD | LIVE |
+| 2026|59-12-15 | 216.38 CAD | LIVE |
+| 2026|59-12-16 | 216.35 CAD | LIVE |
+| 2026|59-12-17 | 217.23 CAD | LIVE |
+| 2026|59-12-18 | 216.60 CAD | LIVE |
+| 2026|59-12-19 | 216.45 CAD | LIVE |
+| 2026|59-12-22 | 215.58 CAD | LIVE |
+| 2026|59-12-23 | 215.21 CAD | LIVE |
 
 ## Description
 
