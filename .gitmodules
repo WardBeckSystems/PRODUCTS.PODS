@@ -2,3 +2,79 @@
 	path = POD10A
 	url = https://github.com/WardBeckSystems/POD10A.AES-Switcher.git
 	branch = main
+[submodule "POD1"]
+	path = POD1
+	url = https://github.com/WardBeckSystems/POD1.Bi-Directional-Audio-Interface.git
+	branch = main
+[submodule "POD10"]
+	path = POD10
+	url = https://github.com/WardBeckSystems/POD10.Digital-Audio-Switcher.git
+	branch = main
+[submodule "POD11"]
+	path = POD11
+	url = https://github.com/WardBeckSystems/POD11.AES-EBU-Audio-Monitor.git
+	branch = main
+[submodule "POD11A"]
+	path = POD11A
+	url = https://github.com/WardBeckSystems/POD11A.Digital-Stereo-Loudness-Meter.git
+	branch = main
+[submodule "POD12"]
+	path = POD12
+	url = https://github.com/WardBeckSystems/POD12.Digital-Audio-Distribution-Amplifier.git
+	branch = main
+[submodule "POD12A"]
+	path = POD12A
+	url = https://github.com/WardBeckSystems/POD12A.Digital-Audio-DA.git
+	branch = main
+[submodule "POD13"]
+	path = POD13
+	url = https://github.com/WardBeckSystems/POD13.Dual-AES-EBU-Digital-To-Analog-Converter.git
+	branch = main
+[submodule "POD13A"]
+	path = POD13A
+	url = https://github.com/WardBeckSystems/POD13A.Dual-Digital-Analog-Converter.git
+	branch = main
+[submodule "POD14"]
+	path = POD14
+	url = https://github.com/WardBeckSystems/POD14.Dual-Analog-To-AES-EBU-Converter.git
+	branch = main
+[submodule "POD14A"]
+	path = POD14A
+	url = https://github.com/WardBeckSystems/POD14A.Dual-Analog-To-Digital-Converter.git
+	branch = main
+[submodule "POD14B"]
+	path = POD14B
+	url = https://github.com/WardBeckSystems/POD14B.Dual-Analog-To-Digital-Converter.git
+	branch = main
+[submodule "POD15"]
+	path = POD15
+	url = https://github.com/WardBeckSystems/POD15.Composite-Video-Distribution-Amplifier.git
+	branch = main
+[submodule "POD15A"]
+	path = POD15A
+	url = https://github.com/WardBeckSystems/POD15A.Analog-Video-Distribution-Amplifier.git
+	branch = main
+[submodule "POD16"]
+	path = POD16
+	url = https://github.com/WardBeckSystems/POD16.Stereo-Audio-Fader.git
+	branch = main
+[submodule "POD17"]
+	path = POD17
+	url = https://github.com/WardBeckSystems/POD17.Digital-Audio-Distribution-Amplifier.git
+	branch = main
+[submodule "POD18"]
+	path = POD18
+	url = https://github.com/WardBeckSystems/POD18.Quad-Audio-Interface.git
+	branch = main
+[submodule "POD19"]
+	path = POD19
+	url = https://github.com/WardBeckSystems/POD19.SDI-To-AES-De-Embedder.git
+	branch = main
+[submodule "POD2"]
+	path = POD2
+	url = https://github.com/WardBeckSystems/POD2.Stereo-Audio-Switcher.git
+	branch = main
+[submodule "POD20"]
+	path = POD20
+	url = https://github.com/WardBeckSystems/POD20.Serial-Digital-Video-Distribution-Amplifier.git
+	branch = main
